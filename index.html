@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>力学演習B｜学習ノート</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;color:#24354b;background:#f3f5f8;font-size:15px;line-height:1.65;--accent:#275b89;--muted:#65768b;--line:#dce4ec}
+*{box-sizing:border-box}body{margin:0 auto;max-width:880px;padding:24px 16px 70px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}header h1{font-size:19px;margin:0;letter-spacing:.02em}header span{color:var(--accent);font-size:25px;font-weight:800;margin-right:8px}small,.muted{font-size:13px;color:var(--muted)}h2{font-size:19px;margin:0 0 8px}h3{font-size:16px;margin:15px 0 6px}p{margin:7px 0}a{color:var(--accent);text-underline-offset:3px}
+.hero{background:#122c46;color:white;padding:25px;border-radius:22px;position:relative;overflow:hidden;isolation:isolate}.hero:after{content:"";position:absolute;z-index:-1;right:-55px;top:-100px;width:305px;height:305px;border-radius:50%;border:1px solid #597c9b;box-shadow:0 0 0 34px #ffffff06,0 0 0 68px #ffffff05,0 0 0 100px #ffffff04}.hero small{color:#c0d2e4}.hero h2{font-size:38px;line-height:1.2;margin:6px 0 20px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.hero progress{width:100%;height:12px;accent-color:#7dd6c4;margin:10px 0}.hero .sub{color:#c0d2e4;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}.stats>div{background:#ffffff10;padding:12px;border-radius:12px}.stats b{display:block;font-size:20px}.panel,details{background:white;border:1px solid var(--line);border-radius:15px;margin:12px 0}.panel{padding:20px}nav{display:flex;gap:5px;margin:24px 0 12px;flex-wrap:wrap}button,select{font:inherit}button{border:0;border-radius:9px;background:#e7edf4;color:#29445f;padding:9px 12px;cursor:pointer;font-weight:600}nav button{flex:1;white-space:nowrap;font-size:14px}nav button[aria-selected=true],.primary{background:var(--accent);color:white}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #71a9d5;outline-offset:2px}.tag{display:inline-block;padding:2px 8px;border-radius:6px;background:#eaf0f7;color:#415c76;font-size:12px;white-space:nowrap}.high{color:#9a4d21;background:#fff0e3}.top{color:#a33338;background:#fce9e9}.ok{color:#176454;background:#e4f4ed}.topic{display:grid;grid-template-columns:1fr auto;gap:8px;border-top:1px solid #e9eef3;padding:14px 0;align-items:center}.topic:first-of-type{border-top:0}.topic b{display:block}.topic small{display:block;margin-top:3px}.topic select{max-width:142px;padding:7px;border:1px solid var(--line);border-radius:8px;background:white;color:#24354b}.topic .tag{margin-top:4px}details{overflow:hidden}summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;align-items:center;gap:10px}summary::-webkit-details-marker{display:none}summary b{flex:1}summary:after{content:"＋";color:var(--accent)}details[open] summary:after{content:"−"}details[open] summary{border-bottom:1px solid var(--line)}details>div{padding:12px 18px 16px}.tasks{padding-left:20px;margin:8px 0}.tasks li{margin:6px 0}.eq{background:#edf3f9;border-left:3px solid #6486a7;padding:10px 12px;border-radius:5px;font-family:Georgia,"Times New Roman",serif;font-size:17px;overflow-wrap:anywhere;white-space:pre-line}.theory h3{margin:24px 0 6px;color:#254b6c}.theory h3:first-child{margin-top:0}.notice{border-left:3px solid #d98a46;padding:8px 12px;background:#fff7ed;border-radius:4px;font-size:14px}.filter{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}footer{font-size:12px;color:var(--muted);margin-top:25px}.empty{padding:30px 15px;text-align:center;color:var(--muted)}.checkline{display:flex;gap:11px;padding:8px 0;border-bottom:1px solid #edf2f6;align-items:flex-start}.checkline input{accent-color:var(--accent);width:19px;height:19px;flex:none}.checkline:last-child{border:0}.note-links a{display:inline-block;margin:3px 10px 3px 0}
+@media(max-width:520px){header{align-items:flex-start}header h1{font-size:17px}header small{text-align:right;font-size:12px}.hero{padding:20px}.hero h2{font-size:32px}.stats>div{padding:9px}.stats b{font-size:18px}.panel{padding:16px}.topic{grid-template-columns:1fr 115px}.topic select{width:115px;font-size:13px}.tag{font-size:11px}nav button{padding:8px 7px;font-size:13px}summary{padding:13px}}
+</style>
+</head>
+<body>
+<header><h1><span>↻</span>力学演習B</h1><small>期末試験<br>2027年1月23日</small></header>
+<section class="hero" aria-label="学習進捗"><small>試験まで</small><h2 id="countdown">—</h2><div class="row"><b id="pct">定着度 0%</b><small id="masterCount">0 / 20 テーマ</small></div><progress id="progress" max="20" value="0" aria-label="自力解答できるテーマ数"></progress><div class="sub">1月20日までに定着度90%（18 / 20テーマ）</div><div class="stats"><div><small>定着</small><b id="statA">0</b></div><div><small>要復習</small><b id="statR">0</b></div><div><small>未評価</small><b id="statU">20</b></div></div></section>
+<section class="panel"><small id="todayDate">12/31</small><h2 id="todayTitle">今日の課題</h2><p id="todayDesc"></p><div id="todayTasks"></div><p class="muted">通常は35〜60分。重い日は3問程度、軽い日は6〜8問まで。量子力学の学習を優先。</p><a href="https://k-ske.github.io/rikigaku-ennsyuuB-kimatu-no.1/#k13" target="_blank" rel="noopener noreferrer">授業の問題・解答例を開く ↗</a></section>
+<nav aria-label="表示する内容"><button data-tab="plan" aria-selected="true">学習計画</button><button data-tab="topics" aria-selected="false">定着度</button><button data-tab="review" aria-selected="false">要復習</button><button data-tab="theory" aria-selected="false">理論ノート</button><button data-tab="log" aria-selected="false">学習記録</button></nav>
+<main id="main"></main>
+<footer>定着度は、初見の類題をヒントなしで立式から解けると確認したテーマ（20項目）の割合。閲覧・計画チェックだけでは定着扱いにしない。手動の変更はこの端末内だけで保存され、GitHubへは送信されません。チャットでの演習記録は別途コミットして反映します。<p id="storageNotice"></p></footer>
+<script>
+// === ChatGPT が更新する学習データ（GitHub側の記録） ===
+const topics=[
+{id:"p7-1",week:7,title:"剛体振り子",priority:3,note:"トルク・微小角近似・周期・初期条件・エネルギー"},
+{id:"p7-2",week:7,title:"円板と物体A",priority:2,note:"張力・初速度・束縛条件・停止時刻と上昇高さ"},
+{id:"p10-1",week:10,title:"2つの質点",priority:1,note:"軸からの距離と和の定理"},
+{id:"p10-2",week:10,title:"細い棒",priority:1,note:"線密度と一次元積分"},
+{id:"p10-3",week:10,title:"円板（中心軸）",priority:1,note:"円環の面積と積分"},
+{id:"p10-4",week:10,title:"円板（直径軸）",priority:2,note:"極座標・軸からの距離・直交軸"},
+{id:"p10-5",week:10,title:"円柱",priority:2,note:"中心軸・横軸・平行軸の定理"},
+{id:"p10-6",week:10,title:"中空円筒",priority:2,note:"積分範囲・密度の違い"},
+{id:"p10-7",week:10,title:"中実球",priority:3,note:"球座標・体積要素・sin³の積分"},
+{id:"p10-8",week:10,title:"薄い球殻",priority:3,note:"面積要素・質量分布と回転しやすさ"},
+{id:"p11-1",week:11,title:"中心から離れた軸（棒）",priority:2,note:"平行軸の定理と重心"},
+{id:"p11-2",week:11,title:"くり抜いた円板",priority:3,note:"除去部分の質量・平行軸・直交軸"},
+{id:"p12-1",week:12,title:"球の振り子",priority:3,note:"慣性モーメント・周期・距離による変化"},
+{id:"p12-2",week:12,title:"ヨーヨー",priority:2,note:"並進・回転・落下加速度の2通りの導出"},
+{id:"p12-3",week:12,title:"2段滑車",priority:3,note:"異なる半径・張力・角加速度"},
+{id:"p12-4",week:12,title:"円環内を転がる円板",priority:4,note:"重心の円運動・回転角の符号・微小振動"},
+{id:"p13-1",week:13,title:"斜面を転がる球",priority:3,note:"静止摩擦・滑りなし条件・速度・滑る場合"},
+{id:"p13-2",week:13,title:"斜面と滑車",priority:3,note:"連立方程式・左右の張力の差"},
+{id:"p13-3",week:13,title:"大球上を転がる小球",priority:4,note:"向心加速度・垂直抗力ゼロ・エネルギー"},
+{id:"p13-4",week:13,title:"糸で引く円柱",priority:4,note:"摩擦の向き・力のモーメント・滑らない力の範囲"}
+];
+// 評価は実際に解いた後にのみ追加する。status: 0 未評価 / 1 要理解 / 2 ヒント必要 / 3 自力可・再確認 / 4 定着
+const records={};
+const logs=[{date:"2026-12-31",title:"対策開始・計画作成",text:"第7・10・11・12・13回の範囲と基礎公式を整理。第1問から演習予定。現時点では解答結果未確認のため全テーマ未評価。",weak:[]}];
+const plan=[
+["12/31","基礎力の確認",["棒の慣性モーメント","平行軸の定理","剛体振り子の立式・周期","ヨーヨーの落下加速度","斜面を転がる球のエネルギー"]],
+["1/1","回転と積分",["円板の中心軸・直径軸","円板と物体Aの運動","斜面を転がる球の立式・摩擦","球座標の体積要素","前日の要復習"]],
+["1/2","球と滑車",["質点系・円柱の慣性モーメント","中実球の慣性モーメント","球の振り子","2段滑車の立式","前日の要復習"]],
+["1/3","転がりの束縛",["球殻の慣性モーメント","中空円筒の慣性モーメント","斜面と滑車","円環内を転がる円板","以前の要復習"]],
+["1/4","定理と離脱",["くり抜いた円板（平行軸・直交軸）","大球上を転がる小球の動径方向","円環の束縛条件","剛体振り子の復習","要復習"]],
+["1/5","摩擦と総合",["軽めの慣性モーメント確認","糸で引く円柱","大球上の離脱条件","ヨーヨーの別解","要復習"]],
+["1/6〜1/10","標準問題を定着",["各日：基礎1、立式2、応用1、復習1","円環・球の離脱・糸で引く円柱を類題で再演習","1/10時点の目標：65%"]],
+["1/11〜1/15","苦手・複合問題の反復",["各日：標準2、重い応用1〜2、復習1","球・球殻、くり抜き、振り子、滑車を必要に応じ再演習","1/15時点の目標：80%"]],
+["1/16〜1/19","量子力学優先・短時間維持",["各日：要復習中心に2〜3問","苦手な式の立て方を白紙で再現","1/19時点の目標：85%"]],
+["1/20","到達度チェック",["未評価・要復習テーマを優先","解答例を見ずに立式から計算","目標：18/20テーマを定着"]],
+["1/21〜1/22","残った弱点の最終確認",["重い問題を中心に3〜5問","公式・摩擦・符号・束縛条件の最終確認"]]
+];
+const studyNotes=[
+["慣性モーメントの本質","回転軸から遠い質量ほど回転させにくい。軸に垂直な距離を二乗し、質量要素について積分する。形状に応じて線密度・面密度・体積密度を選ぶ。","I = ∫ r⊥² dm\ndm = λ dx, σ dS, ρ dV","棒は中心軸で ML²/12、円板は中心垂直軸で MR²/2、直径軸で MR²/4、中実球は 2MR²/5、薄い球殻は 2MR²/3。導出を理解すること。"],
+["軸を移動する・穴を開ける","平行軸の定理は重心を通る軸と、それに平行な軸を結びつける。薄板の直交軸の定理は同一点で交わる互いに直交する軸に使う。穴のある板は元の板から穴部分を引く。","I = I_G + Md²\nI_z = I_x + I_y","穴の質量は元の面密度と穴の面積から計算し、双方を同じ回転軸に移して引く。"],
+["並進・回転の運動方程式","まず物体ごとに力の図を描き、座標の正方向と回転軸を決める。並進には重心の運動、回転には選んだ軸のモーメントを用いる。固定軸や重心まわりの対象問題では Iα を用いる。","ΣF = Ma\nΣτ = Iα\nτ = r × F（ベクトル）","トルクの大きさは力と作用線までの垂直距離の積。張力や摩擦力が未知数なら並進・回転を連立する。"],
+["滑らない条件","静止した接触面で純粋に転がるなら接点の速度は0。回転と並進を結びつける束縛条件は幾何学から導く。","v = Rω, a = Rα（適切な符号）","円環内では重心の軌道半径が L−a、円板自身の半径が a。角度の符号を揃える。異なる半径の滑車では物体の加速度が異なる。"],
+["エネルギー保存則","非保存力が仕事をしない条件で、並進・回転と重力ポテンシャルを足したものが一定。固定面での純粋な転がりでは静止摩擦の接点が静止し、静止摩擦は仕事をしない。","E = ½Mv² + ½Iω² + Mgh = 一定","運動方程式に速度や角速度を掛けて積分すると、エネルギー保存則を導ける場合がある。動摩擦では一般に力学的エネルギーは保存しない。"],
+["剛体振り子と単振動","支点から重心までの距離を h とすると、重力の復元トルクは −Mgh sinθ。微小角のときのみ単振動となる。","Iθ̈ = −Mgh sinθ\nθ̈ ≈ −(Mgh/I)θ\nT = 2π√(I/Mgh)","θはラジアン。sinθ ≈ θ、cosθ ≈ 1−θ²/2。初期条件で一般解の係数を決める。"],
+["摩擦の条件","静止摩擦力は必要な値を取り、上限が μN。先に運動方程式から符号を含む摩擦力を求め、上限と比較する。","|f| ≤ μN\n|f_k| = μ_k N","摩擦方向は接触点の相対滑り（または滑ろうとする向き）に逆らう。斜面で垂直方向に他の力・加速度がなければ N=Mg cosθ。"],
+["円運動と離脱","重心の軌道に沿って動径方向の運動方程式を立てる。垂直抗力がゼロになる時点が離脱の候補。","a_r = v²/R\nN = 0（離脱条件）","転がりを仮定する問題ではエネルギーと離脱条件を連立する。ただし現実の有限摩擦では離脱前に滑り始めることがある。"]
+];
+</script>
+<script>
+const $=id=>document.getElementById(id), labels=["未評価","要理解","ヒント必要","自力可・再確認","定着"],priority=["","軽い","標準","重点","最重点"];
+let local={status:{},tasks:{}},tab="plan",filter="all";
+try{const saved=JSON.parse(localStorage.getItem("mechanics-study-v1")||"{}");local={status:saved.status||{},tasks:saved.tasks||{}}}catch(e){$("storageNotice").textContent="端末内の保存を読み込めません。"}
+function save(){try{localStorage.setItem("mechanics-study-v1",JSON.stringify(local))}catch(e){$("storageNotice").textContent="端末内に保存できないため、この変更は一時的です。"}}
+function status(t){return local.status[t.id]??records[t.id]?.status??0}
+function dateKey(){return new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric"}).format(new Date())}
+function countdown(){const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tokyo",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date());const obj=Object.fromEntries(parts.map(p=>[p.type,p.value]));const d=Math.round((Date.UTC(2027,0,23)-Date.UTC(+obj.year,+obj.month-1,+obj.day))/86400000);$("countdown").textContent=d>0?"あと "+d+" 日":d===0?"試験当日":"試験終了"}
+function stats(){const a=topics.filter(t=>status(t)===4).length,r=topics.filter(t=>status(t)>0&&status(t)<4).length,u=topics.length-a-r;$("pct").textContent="定着度 "+Math.round(a/topics.length*100)+"%";$("masterCount").textContent=a+" / "+topics.length+" テーマ";$("progress").value=a;$("statA").textContent=a;$("statR").textContent=r;$("statU").textContent=u}
+function today(){let k=dateKey(),i=plan.findIndex(p=>p[0]===k);if(i<0){const [m,d]=k.split("/").map(Number);i=m===1&&d>=6?(d<=10?6:d<=15?7:d<=19?8:d===20?9:d<=22?10:-1):0}if(i<0){$("todayDate").textContent=k;$("todayTitle").textContent="試験";$("todayDesc").textContent="落ち着いて基本の立式を確認。";$("todayTasks").innerHTML="";return}const p=plan[i];$("todayDate").textContent=p[0];$("todayTitle").textContent=p[1];$("todayDesc").textContent="基礎・立式・応用を混ぜて取り組む。";$("todayTasks").innerHTML=p[2].map((task,j)=>'<label class="checkline"><input type="checkbox" data-task="'+k+'-'+j+'" '+(local.tasks[k+'-'+j]?'checked':'')+'><span>'+task+'</span></label>').join("")}
+function topicHTML(t){const s=status(t),rec=records[t.id];return '<div class="topic"><div><b>'+t.title+'</b><small>'+t.note+'</small><span class="tag '+(t.priority===4?'top':t.priority===3?'high':'')+'">'+priority[t.priority]+' · '+([0,1,2,3,4][t.priority])+'回目安</span> '+(s===4?'<span class="tag ok">定着済</span>':'')+(rec?.next?'<small>次回復習：'+rec.next+'</small>':'')+(rec?.note?'<small>'+rec.note+'</small>':'')+'</div><select aria-label="'+t.title+'の習熟度" data-topic="'+t.id+'">'+labels.map((v,i)=>'<option value="'+i+'" '+(i===s?'selected':'')+'>'+v+'</option>').join("")+'</select></div>'}
+function render(){document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===tab));let html="";
+if(tab==="plan"){html='<section class="panel"><h2>進め方</h2><p>1日5問を目安に、基礎計算1問・立式と標準計算2問・応用1問・復習1問。難しいものを優先し、軽いものは頻度を落とす。</p><p class="muted">予定は解答状況によって調整。1/20の90%は目標で、達成を保証するものではない。</p></section>'+plan.map((p,i)=>'<details '+(p[0]===dateKey()?'open':'')+'><summary><small>'+p[0]+'</small><b>'+p[1]+'</b></summary><div><ul class="tasks">'+p[2].map(t=>'<li>'+t+'</li>').join("")+'</ul></div></details>').join("")}
+if(tab==="topics"){html='<section class="panel"><h2>単元別の習熟度</h2><p>20テーマのうち18テーマを定着させる。定着は類題を別日に自力で解けたことを基準とする。</p><div class="filter">'+[["all","全て"],["heavy","重点以上"],["untested","未評価"],["mastered","定着"]].map(([k,v])=>'<button data-filter="'+k+'" class="'+(k===filter?'primary':'')+'">'+v+'</button>').join("")+'</div></section>'+[7,10,11,12,13].map(w=>{const ts=topics.filter(t=>t.week===w&&(filter==="all"||filter==="heavy"&&t.priority>=3||filter==="untested"&&status(t)===0||filter==="mastered"&&status(t)===4));return ts.length?'<details open><summary><b>第'+w+'回</b><small>'+ts.filter(t=>status(t)===4).length+'/'+ts.length+'</small></summary><div>'+ts.map(topicHTML).join("")+'</div></details>':""}).join("")}
+if(tab==="review"){const ts=topics.filter(t=>status(t)>0&&status(t)<4).sort((a,b)=>(records[a.id]?.next||"9999").localeCompare(records[b.id]?.next||"9999")||b.priority-a.priority);html='<section class="panel"><h2>要復習</h2><p>ヒント必須・未理解は翌日、計算ミスは2〜3日後、自力で解けた問題は3〜7日後を目安に再確認する。</p>'+(ts.length?ts.map(topicHTML).join(""):'<p class="empty">まだ要復習として評価したテーマはない。</p>')+'</section><section class="panel"><h2>重点テーマ（未評価を含む）</h2><p class="muted">重点は問題の構造が複雑なもの。苦手と判定されたわけではない。</p>'+topics.filter(t=>t.priority===4).map(topicHTML).join("")+'</section>'}
+if(tab==="theory"){html='<section class="panel theory"><h2>基礎理論と解法の考え方</h2><p>公式の暗記より、成立条件と使う理由を理解する。</p><div class="note-links">'+studyNotes.map((n,i)=>'<a href="#note'+i+'">'+n[0]+'</a>').join("")+'</div>'+studyNotes.map((n,i)=>'<h3 id="note'+i+'">'+(i+1)+'　'+n[0]+'</h3><p>'+n[1]+'</p><div class="eq">'+n[2]+'</div><p>'+n[3]+'</p>').join("")+'<h3>共通の解法</h3><ol class="tasks"><li>力・座標・正の回転方向を決める。</li><li>並進と回転の運動方程式を立てる。</li><li>束縛条件・初期条件を加えて連立する。</li><li>符号、次元、極限、エネルギーなどで検算する。</li></ol></section>'}
+if(tab==="log"){html=logs.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(l=>'<section class="panel"><small>'+l.date+'</small><h2>'+l.title+'</h2><p>'+l.text+'</p>'+(l.weak.length?'<h3>次回確認</h3><ul class="tasks">'+l.weak.map(w=>'<li>'+w+'</li>').join("")+'</ul>':'<p class="muted">実際の苦手分野は演習後に記録する。</p>')+'</section>').join("")}
+$("main").innerHTML=html;stats()}
+document.querySelector("nav").addEventListener("click",e=>{let b=e.target.closest("button[data-tab]");if(b){tab=b.dataset.tab;render()}});
+$("main").addEventListener("click",e=>{let b=e.target.closest("button[data-filter]");if(b){filter=b.dataset.filter;render()}});
+$("main").addEventListener("change",e=>{if(e.target.dataset.topic){local.status[e.target.dataset.topic]=+e.target.value;save();render()}});
+$("todayTasks").addEventListener("change",e=>{if(e.target.dataset.task){local.tasks[e.target.dataset.task]=e.target.checked;save()}});
+countdown();today();render();
+</script>
+</body>
+</html>
